@@ -215,4 +215,4 @@ function getArray<T>(items:T[]): T[]{
 let numArray = getArray<number>([1,2,3,4])
 let strArray = getArray<string>(['hello','john'])
 
-strArray.push('Hellow')
+strArray.push('Hello')

@@ -107,5 +107,5 @@ function getArray(items) {
 }
 let numArray = getArray([1, 2, 3, 4]);
 let strArray = getArray(['hello', 'john']);
-strArray.push('Hellow');
+strArray.push('Hello');
 //# sourceMappingURL=index.js.map
